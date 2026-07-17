@@ -1,50 +1,76 @@
-# **Smart Sight: GUI for Computer Vision using YOLOv7**
+# Smart Sight – YOLOv7 GUI for Object Detection
 
-Smart Sight is a Python-based GUI application designed to facilitate computer vision tasks using the YOLOv7 algorithm. This intuitive interface allows users to perform object detection on images and videos with ease, adjusting various parameters to optimize performance and view results in real-time.
-
----
-
-<ins> **Features** </ins>
-
-**User-friendly Interface**: Easily navigate through options to set weight and source paths, adjust image size, confidence level, and IOU threshold.
-
-**Real-time Detection**: Perform object detection on images and videos and view results instantly.
-
-**Parameter Adjustment**: Customize detection parameters such as size, confidence level, and IOU threshold for optimized performance.
-
-**Output Display**: View detailed output parameters and logs directly within the GUI.
-
-**Result Visualization**: Compare original and inferred images side by side for easy analysis.
+A desktop application that provides a simple graphical interface for running YOLOv7 object detection on images and videos without requiring command-line interaction.
 
 ---
 
-<ins> **Technologies Used**  </ins>
+## Overview
 
-**Python**: Core programming language.
-
-**YOLOv7**: State-of-the-art object detection algorithm.
-
-**Tkinter**: Used for building the graphical user interface.
-
-**OpenCV**: For image and video processing.
+Running object detection models typically requires command-line configuration and manual parameter tuning. Smart Sight simplifies this process through a desktop GUI that allows users to configure inference settings, execute object detection, and visualize results using an intuitive interface.
 
 ---
 
-**YOLOv7 repository from:** https://github.com/WongKinYiu/yolov7
+## Key Features
+
+- Graphical interface built with Tkinter
+- Object detection using YOLOv7
+- Image and video inference
+- Configurable confidence and IoU thresholds
+- Adjustable input image size
+- Real-time inference execution
+- Detection result visualization
 
 ---
 
-Gui Interface:
+## Technologies Used
 
-![Interface](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI/blob/main/gui.png)
+### Programming
+
+- Python
+
+### Computer Vision
+
+- YOLOv7
+- OpenCV
+
+### User Interface
+
+- Tkinter
 
 ---
 
-Sample inferred outputs:
+## GUI Preview
 
-![Image1](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI/blob/main/sample%20image1.jpg)
+![](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI/blob/main/gui.png)
 
-![Image2](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI/blob/main/streetDetected.jpg)
+---
 
+## Sample Detection Results
 
-[Download and Watch the Video](sample%20video1.mp4)
+### Indoor Object Detection
+
+![](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI/blob/main/sample%20image1.jpg)
+
+### Street Scene Detection
+
+![](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI/blob/main/streetDetected.jpg)
+
+---
+
+## Demo Video
+
+[Sample Video](sample%20video1.mp4)
+
+---
+
+## Repository Scope
+
+This repository contains the GUI implementation, inference pipeline integration, and configuration utilities for running YOLOv7 object detection on images and videos.
+
+---
+
+## Acknowledgements
+
+- YOLOv7 by WongKinYiu and contributors
+- OpenCV
+- Tkinter
