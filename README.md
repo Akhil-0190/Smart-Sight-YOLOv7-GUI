@@ -1,47 +1,65 @@
 # Smart Sight – YOLOv7 GUI for Object Detection
 
-A desktop application that provides a simple graphical interface for running YOLOv7 object detection on images and videos without requiring command-line interaction.
+A desktop application that provides a graphical interface for running YOLOv7 object detection on images, videos, and live webcam feeds without requiring command-line interaction.
 
 ---
 
 ## Overview
 
-Running object detection models typically requires command-line configuration and manual parameter tuning. Smart Sight simplifies this process through a desktop GUI that allows users to configure inference settings, execute object detection, and visualize results using an intuitive interface.
+Running object detection models typically requires command-line configuration and manual parameter tuning. Smart Sight simplifies this process through a Tkinter desktop GUI that lets users browse model weights and media files, configure inference settings, execute YOLOv7 detection, and open the resulting outputs directly.
 
 ---
 
 ## Key Features
 
 - Graphical interface built with Tkinter
-- Object detection using YOLOv7
-- Image and video inference
-- Configurable confidence and IoU thresholds
-- Adjustable input image size
-- Real-time inference execution
-- Detection result visualization
+- Object detection powered by YOLOv7
+- Image, video, and webcam inference
+- Configurable confidence threshold, IoU threshold, and input image size
+- Non-blocking background inference execution with live log output
+- Quick buttons to open original and inferred media
 
 ---
 
 ## Technologies Used
 
-### Programming
+- **Language:** Python
+- **Computer Vision & Deep Learning:** YOLOv7, PyTorch, OpenCV
+- **User Interface:** Tkinter
 
-- Python
+---
 
-### Computer Vision
+## Getting Started
 
-- YOLOv7
-- OpenCV
+`detect.py` depends on the `models/` and `utils/` packages from the upstream [WongKinYiu/yolov7](https://github.com/WongKinYiu/yolov7) repository.
 
-### User Interface
+```bash
+# 1. Clone upstream YOLOv7 and install dependencies
+git clone https://github.com/WongKinYiu/yolov7.git
+cd yolov7
+pip install -r requirements.txt
 
-- Tkinter
+# 2. Download pretrained YOLOv7 weights (e.g., yolov7.pt or yolov7-e6e.pt) into the yolov7 directory
+
+# 3. Copy gui.py and detect.py from Smart-Sight-YOLOv7-GUI into the yolov7 directory, then launch the GUI
+python gui.py
+```
+
+### Direct CLI Examples
+
+```bash
+# Webcam inference
+python detect.py --weights yolov7-e6e.pt --source 0
+
+# Image or video file inference
+python detect.py --weights yolov7-e6e.pt --source path/to/file
+```
 
 ---
 
 ## GUI Preview
 
-![](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI/blob/main/gui.png)
+![Smart Sight GUI](gui.png)
 
 ---
 
@@ -49,11 +67,11 @@ Running object detection models typically requires command-line configuration an
 
 ### Indoor Object Detection
 
-![](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI/blob/main/sample%20image1.jpg)
+![Indoor Object Detection](sample%20image1.jpg)
 
 ### Street Scene Detection
 
-![](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI/blob/main/streetDetected.jpg)
+![Street Scene Detection](streetDetected.jpg)
 
 ---
 
@@ -63,14 +81,13 @@ Running object detection models typically requires command-line configuration an
 
 ---
 
-## Repository Scope
+## Acknowledgements
 
-This repository contains the GUI implementation, inference pipeline integration, and configuration utilities for running YOLOv7 object detection on images and videos.
+- [YOLOv7](https://github.com/WongKinYiu/yolov7) by WongKinYiu and contributors
+- OpenCV & Tkinter
 
 ---
 
-## Acknowledgements
+## License
 
-- YOLOv7 by WongKinYiu and contributors
-- OpenCV
-- Tkinter
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
