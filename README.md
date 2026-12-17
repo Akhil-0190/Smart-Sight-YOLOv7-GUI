@@ -83,6 +83,8 @@ python detect.py --weights yolov7-e6e.pt --source path/to/file
 
 ## Acknowledgements
 
+Developed collaboratively as an academic computer vision project.
+
 - [YOLOv7](https://github.com/WongKinYiu/yolov7) by WongKinYiu and contributors
 - OpenCV & Tkinter
 
